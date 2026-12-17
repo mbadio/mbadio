@@ -1,10 +1,1 @@
-- 👋 Hi, I’m Myrielle (@mbadio)
-- 👀 I’m interested in  Data Science
-- 🌱 I’m currently learning Python 3
-- 💞️ I’m looking to collaborate  on projects
-- 📫 How to reach me  send me a message
-
-<!---
-mbadio/mbadio is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<img width="2172" height="724" alt="Myrielle&#39;s data science collaboration banner" src="https://github.com/user-attachments/assets/41a0bf18-f88e-44e3-bc98-7be82a2dd4d4" />
